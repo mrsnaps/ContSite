@@ -44,9 +44,8 @@
 
 /* inner layout matches your .app width + spacing */
 .topContainer .inner {
-  max-width: 48rem;
-  /* margin-left: auto;
-  margin-right: auto; */
+  max-width: 100%;
+  box-sizing: border-box;
   padding-left: 1rem;
   padding-right: 1rem;
   width: 100%;
@@ -105,16 +104,113 @@
   object-fit: cover;
 }
 .icon {
-    margin-top: 0.5vw;
-    width: clamp(50px, 2vw, 150px); /* min 50px, scales with viewport, max 150px */
-    height: auto;
-    float: left;
+  margin-top: 0.5vw;
+  width: clamp(50px, 2vw, 150px);
+  height: auto;
+  margin-right: 0.75rem;
 }
 .brand-name {
-    color: #A18558;
-    float: left;
-    padding-left: 1vw;
-    margin-top: 1.2vw;
-    font-size: clamp(1.5rem, 1.5vw, 3rem);
+  color: #A18558;
+  margin: 0;
+  padding-left: 0.5rem;
+  font-size: clamp(1.5rem, 1.5vw, 3rem);
+  display: inline-block;
+}
+/* .topContainer .navLinks {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-left: auto;
+}
+
+
+.topContainer .navLinks button {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.925rem;
+  cursor: pointer;
+  opacity: 0.95;
+}
+
+.topContainer .navLinks button:hover {
+  color: #A18558;
+  background: rgba(255,255,255,0.04);
+  opacity: 1;
+  border-radius: 0.375rem;
+}
+
+.topContainer .navLinks button:focus {
+  outline: 2px solid rgba(161,133,88,0.25);
+  outline-offset: 2px;
+} */
+/* hamburger + mobile menu */
+.hamburger {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 0.25rem;
+  margin-left: 0.5rem;
+}
+
+/* small visual tweaks for nav buttons */
+.nav-btn {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.925rem;
+  cursor: pointer;
+  opacity: 0.95;
+}
+.nav-btn:hover,
+.nav-btn.active {
+  color: #A18558;
+  background: rgba(255,255,255,0.04);
+  border-radius: 0.375rem;
+}
+
+/* mobile menu (hidden by default) */
+.mobileMenu {
+  display: none;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.5rem 1rem 1rem;
+  background: #0b0b0b;
+  position: absolute;
+  top: 4rem;
+  left: 0;
+  right: 0;
+  z-index: 48;
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 240ms ease;
+}
+.mobileMenu.open {
+  display: flex;
+  max-height: 240px;
+}
+
+/* Responsive breakpoint: switch to hamburger under 640px */
+@media (max-width: 640px) {
+  .topContainer .desktopNav {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+  }
+}
+
+/* Desktop: ensure nav sits right and spans full width header */
+@media (min-width: 641px) {
+  .desktopNav {
+    margin-left: auto;
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+  }
 }
 }
