@@ -66,11 +66,11 @@ export default function App() {
         <main className="app mainContent">
           <h1 className="text-2xl">Continental Club - <br/>Exclusivity Redefined</h1>
 
-          <img
+          {/* <img
             className="img"
             src="https://static.wixstatic.com/media/87b01b_9ed97b24e8f8427091e182b2ae163bfdf000.jpg/v1/fill/w_602,h_320,al_c,q_80,usm_0.33_1.00_0.00,enc_avif,quality_auto/87b01b_9ed97b24e8f8427091e182b2ae163bfdf000.jpg"
             alt="Continental Club"
-          />
+          /> */}
 
           {/* <div className="form-container">
             <form className="form" onSubmit={(e) => e.preventDefault()}>
